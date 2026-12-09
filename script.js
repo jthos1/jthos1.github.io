@@ -60,7 +60,8 @@ const projects = [
     "type": "Comic · 2026",
     "desc": "A three-page comic inspired by Alessio Okumura’s series The Saint of New Orleans, created for an upcoming anthology.",
     "images": [
-      "assets/project-05/EL-SANTO-DE-NUEVA-ORLEANS-JOSHUA-GREY-JGREY.jpg"
+      "assets/project-05/getting-high-01.jpg",
+      "assets/project-05/getting-high-02.jpg"
     ]
   },
   {
